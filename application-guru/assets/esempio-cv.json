@@ -1,0 +1,100 @@
+{
+ "title": "CV Alex Rivera - Northfield Tools",
+ "contact": {
+  "name": "Alex Rivera",
+  "phone": "+00 000 000 0000",
+  "email": "alex.rivera@example.com",
+  "linkedin": "www.linkedin.com/in/example-profile"
+ },
+ "summary": "MSc student in Marketing with experience in CRM data, event promotion and sales analysis. As Marketing Intern at Lakeview Furniture, I moved 4,000+ customer records from spreadsheets into HubSpot, segmented them by purchase history and used the segments to plan a spring showroom event that brought in 300+ visitors. At the student theatre association, I ran ticket sales and social media promotion for six shows. I work in Excel, Python and PowerPoint, and use AI assistants in my daily work.",
+ "sections": [
+  {
+   "title": "Education",
+   "entries": [
+    {
+     "org": "Example University of Business",
+     "place": "Example City, Country",
+     "role": "MSc in Marketing, Digital Strategy",
+     "dates": "September 2026 – Present",
+     "bullets": [
+      "Relevant coursework: Consumer Behaviour, Marketing Analytics, B2B Sales",
+      "Extracurriculars: Marketing Club (Events Team), Student Mentoring Programme"
+     ]
+    },
+    {
+     "org": "Sample State University",
+     "place": "Sample Town, Country",
+     "role": "BSc in Business Administration",
+     "dates": "September 2023 – July 2026",
+     "bullets": [
+      "Final grade: 108/110; scholarship for academic merit",
+      "Final dissertation: Customer retention in subscription businesses; analysis conducted in Excel and Python",
+      "Relevant coursework: Marketing (30), Statistics (30), Corporate Finance (28)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Experience",
+   "entries": [
+    {
+     "org": "Lakeview Furniture",
+     "place": "Sample Town, Country",
+     "role": "Marketing Intern",
+     "dates": "February 2026 – June 2026",
+     "bullets": [
+      "Moved 4,000+ customer records from spreadsheets into HubSpot, removing duplicates and checking consent for marketing emails",
+      "Segmented customers by purchase history and used the segments to plan invitations for the spring showroom event",
+      "Coordinated the spring showroom event: invitations, supplier timing and guest list; 300+ visitors over two days",
+      "Prepared monthly PowerPoint reports on newsletter open rates for the sales manager"
+     ]
+    },
+    {
+     "org": "Corner Books",
+     "place": "Sample Town, Country",
+     "role": "Sales Assistant, part-time",
+     "dates": "September 2024 – January 2026",
+     "bullets": [
+      "Served customers at the till and on the shop floor, around 80 customers on a typical Saturday",
+      "Tracked weekly sales of new titles in Excel and suggested reorders to the shop owner"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Activities & Volunteering",
+   "entries": [
+    {
+     "org": "Student Theatre Association",
+     "place": "Sample Town, Country",
+     "role": "Promotion and Ticketing Coordinator",
+     "dates": "October 2023 – June 2026",
+     "bullets": [
+      "Ran ticket sales and social media promotion for six shows; set up an online booking form that replaced paper lists"
+     ]
+    },
+    {
+     "org": "Local Food Bank",
+     "place": "Sample Town, Country",
+     "role": "Volunteer",
+     "dates": "January 2022 – Present"
+    }
+   ]
+  },
+  {
+   "title": "Certifications",
+   "bullets": [
+    "**Digital**: Google Analytics Certification, HubSpot Inbound Marketing",
+    "**Languages**: IELTS (7.0)"
+   ]
+  },
+  {
+   "title": "Skills & Interests",
+   "bullets": [
+    "**Technical:** Excel, PowerPoint, Python (pandas), HubSpot, Canva, AI assistants",
+    "**Languages:** Native language (C2), English (C1), Spanish (A2)",
+    "**Interests:** Football (8 years), Photography, Hiking"
+   ]
+  }
+ ]
+}
